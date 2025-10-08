@@ -12,6 +12,8 @@
         <junit.version>3.8.1</junit.version>
         <jstl.version>1.2</jstl.version>
         <javax.version>4.0.1</javax.version>
+        <maven.compiler.source>21</maven.compiler.source>
+        <maven.compiler.target>21</maven.compiler.target>
     </properties>
 
     <dependencies>
